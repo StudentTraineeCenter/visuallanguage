@@ -36,3 +36,4 @@ app/ios/Pods/
 # OS junk
 .DS_Store
 Thumbs.db
+.venv-api/

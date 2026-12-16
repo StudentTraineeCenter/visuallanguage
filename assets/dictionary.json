@@ -1,107 +1,379 @@
 {
-  "bag": {
-    "en": "bag",
-    "cs": "taška",
-    "es": "bolso",
-    "de": "Tasche",
-    "fr": "sac"
+  "version": "2026-12-12",
+  "languages": {
+    "en": {
+      "name": "English",
+      "native": "English",
+      "tts": "en-US",
+      "romanization": false,
+      "status": "reviewed"
+    },
+    "fr": {
+      "name": "French",
+      "native": "Français",
+      "tts": "fr-FR",
+      "romanization": false,
+      "status": "draft"
+    },
+    "de": {
+      "name": "German",
+      "native": "Deutsch",
+      "tts": "de-DE",
+      "romanization": false,
+      "status": "draft"
+    },
+    "ru": {
+      "name": "Russian",
+      "native": "Русский",
+      "tts": "ru-RU",
+      "romanization": true,
+      "status": "draft"
+    },
+    "es": {
+      "name": "Spanish",
+      "native": "Español",
+      "tts": "es-ES",
+      "romanization": false,
+      "status": "draft"
+    },
+    "el": {
+      "name": "Greek",
+      "native": "Ελληνικά",
+      "tts": "el-GR",
+      "romanization": true,
+      "status": "draft"
+    }
   },
-  "bed": {
-    "en": "bed",
-    "cs": "postel",
-    "es": "cama",
-    "de": "Bett",
-    "fr": "lit"
-  },
-  "bird": {
-    "en": "bird",
-    "cs": "pták",
-    "es": "pájaro",
-    "de": "Vogel",
-    "fr": "oiseau"
-  },
-  "book": {
-    "en": "book",
-    "cs": "kniha",
-    "es": "libro",
-    "de": "Buch",
-    "fr": "livre"
-  },
-  "cat": {
-    "en": "cat",
-    "cs": "kočka",
-    "es": "gato",
-    "de": "Katze",
-    "fr": "chat"
-  },
-  "chair": {
-    "en": "chair",
-    "cs": "židle",
-    "es": "silla",
-    "de": "Stuhl",
-    "fr": "chaise"
-  },
-  "cup": {
-    "en": "cup",
-    "cs": "hrnek",
-    "es": "taza",
-    "de": "Tasse",
-    "fr": "tasse"
-  },
-  "dog": {
-    "en": "dog",
-    "cs": "pes",
-    "es": "perro",
-    "de": "Hund",
-    "fr": "chien"
-  },
-  "horse": {
-    "en": "horse",
-    "cs": "kůň",
-    "es": "caballo",
-    "de": "Pferd",
-    "fr": "cheval"
-  },
-  "lamp": {
-    "en": "lamp",
-    "cs": "lampa",
-    "es": "lámpara",
-    "de": "Lampe",
-    "fr": "lampe"
-  },
-  "pants": {
-    "en": "pants",
-    "cs": "kalhoty",
-    "es": "pantalones",
-    "de": "Hose",
-    "fr": "pantalon"
-  },
-  "shirt": {
-    "en": "shirt",
-    "cs": "košile",
-    "es": "camisa",
-    "de": "Hemd",
-    "fr": "chemise"
-  },
-  "shoe": {
-    "en": "shoe",
-    "cs": "bota",
-    "es": "zapato",
-    "de": "Schuh",
-    "fr": "chaussure"
-  },
-  "table": {
-    "en": "table",
-    "cs": "stůl",
-    "es": "mesa",
-    "de": "Tisch",
-    "fr": "table"
-  },
-  "tree": {
-    "en": "tree",
-    "cs": "strom",
-    "es": "árbol",
-    "de": "Baum",
-    "fr": "arbre"
+  "words": {
+    "bag": {
+      "en": {
+        "text": "bag"
+      },
+      "fr": {
+        "text": "sac"
+      },
+      "de": {
+        "text": "Tasche"
+      },
+      "ru": {
+        "text": "сумка",
+        "roman": "sumka"
+      },
+      "es": {
+        "text": "bolsa"
+      },
+      "el": {
+        "text": "τσάντα",
+        "roman": "tsánta"
+      }
+    },
+    "bed": {
+      "en": {
+        "text": "bed"
+      },
+      "fr": {
+        "text": "lit"
+      },
+      "de": {
+        "text": "Bett"
+      },
+      "ru": {
+        "text": "кровать",
+        "roman": "krovat'"
+      },
+      "es": {
+        "text": "cama"
+      },
+      "el": {
+        "text": "κρεβάτι",
+        "roman": "kreváti"
+      }
+    },
+    "bird": {
+      "en": {
+        "text": "bird"
+      },
+      "fr": {
+        "text": "oiseau"
+      },
+      "de": {
+        "text": "Vogel"
+      },
+      "ru": {
+        "text": "птица",
+        "roman": "ptitsa"
+      },
+      "es": {
+        "text": "pájaro"
+      },
+      "el": {
+        "text": "πουλί",
+        "roman": "poulí"
+      }
+    },
+    "book": {
+      "en": {
+        "text": "book"
+      },
+      "fr": {
+        "text": "livre"
+      },
+      "de": {
+        "text": "Buch"
+      },
+      "ru": {
+        "text": "книга",
+        "roman": "kniga"
+      },
+      "es": {
+        "text": "libro"
+      },
+      "el": {
+        "text": "βιβλίο",
+        "roman": "vivlío"
+      }
+    },
+    "cat": {
+      "en": {
+        "text": "cat"
+      },
+      "fr": {
+        "text": "chat"
+      },
+      "de": {
+        "text": "Katze"
+      },
+      "ru": {
+        "text": "кошка",
+        "roman": "koshka"
+      },
+      "es": {
+        "text": "gato"
+      },
+      "el": {
+        "text": "γάτα",
+        "roman": "gáta"
+      }
+    },
+    "chair": {
+      "en": {
+        "text": "chair"
+      },
+      "fr": {
+        "text": "chaise"
+      },
+      "de": {
+        "text": "Stuhl"
+      },
+      "ru": {
+        "text": "стул",
+        "roman": "stul"
+      },
+      "es": {
+        "text": "silla"
+      },
+      "el": {
+        "text": "καρέκλα",
+        "roman": "karékla"
+      }
+    },
+    "cup": {
+      "en": {
+        "text": "cup"
+      },
+      "fr": {
+        "text": "tasse"
+      },
+      "de": {
+        "text": "Tasse"
+      },
+      "ru": {
+        "text": "чашка",
+        "roman": "chashka"
+      },
+      "es": {
+        "text": "taza"
+      },
+      "el": {
+        "text": "φλιτζάνι",
+        "roman": "flitzáni"
+      }
+    },
+    "dog": {
+      "en": {
+        "text": "dog"
+      },
+      "fr": {
+        "text": "chien"
+      },
+      "de": {
+        "text": "Hund"
+      },
+      "ru": {
+        "text": "собака",
+        "roman": "sobaka"
+      },
+      "es": {
+        "text": "perro"
+      },
+      "el": {
+        "text": "σκύλος",
+        "roman": "skýlos"
+      }
+    },
+    "horse": {
+      "en": {
+        "text": "horse"
+      },
+      "fr": {
+        "text": "cheval"
+      },
+      "de": {
+        "text": "Pferd"
+      },
+      "ru": {
+        "text": "лошадь",
+        "roman": "loshad'"
+      },
+      "es": {
+        "text": "caballo"
+      },
+      "el": {
+        "text": "άλογο",
+        "roman": "álogo"
+      }
+    },
+    "lamp": {
+      "en": {
+        "text": "lamp"
+      },
+      "fr": {
+        "text": "lampe"
+      },
+      "de": {
+        "text": "Lampe"
+      },
+      "ru": {
+        "text": "лампа",
+        "roman": "lampa"
+      },
+      "es": {
+        "text": "lámpara"
+      },
+      "el": {
+        "text": "λάμπα",
+        "roman": "lámpa"
+      }
+    },
+    "pants": {
+      "en": {
+        "text": "pants"
+      },
+      "fr": {
+        "text": "pantalon"
+      },
+      "de": {
+        "text": "Hose"
+      },
+      "ru": {
+        "text": "брюки",
+        "roman": "bryuki"
+      },
+      "es": {
+        "text": "pantalones"
+      },
+      "el": {
+        "text": "παντελόνι",
+        "roman": "pantelóni"
+      }
+    },
+    "shirt": {
+      "en": {
+        "text": "shirt"
+      },
+      "fr": {
+        "text": "chemise"
+      },
+      "de": {
+        "text": "Hemd"
+      },
+      "ru": {
+        "text": "рубашка",
+        "roman": "rubashka"
+      },
+      "es": {
+        "text": "camisa"
+      },
+      "el": {
+        "text": "πουκάμισο",
+        "roman": "poukámiso"
+      }
+    },
+    "shoe": {
+      "en": {
+        "text": "shoe"
+      },
+      "fr": {
+        "text": "chaussure"
+      },
+      "de": {
+        "text": "Schuh"
+      },
+      "ru": {
+        "text": "туфля",
+        "roman": "tuflya"
+      },
+      "es": {
+        "text": "zapato"
+      },
+      "el": {
+        "text": "παπούτσι",
+        "roman": "papoútsi"
+      }
+    },
+    "table": {
+      "en": {
+        "text": "table"
+      },
+      "fr": {
+        "text": "table"
+      },
+      "de": {
+        "text": "Tisch"
+      },
+      "ru": {
+        "text": "стол",
+        "roman": "stol"
+      },
+      "es": {
+        "text": "mesa"
+      },
+      "el": {
+        "text": "τραπέζι",
+        "roman": "trapézi"
+      }
+    },
+    "tree": {
+      "en": {
+        "text": "tree"
+      },
+      "fr": {
+        "text": "arbre"
+      },
+      "de": {
+        "text": "Baum"
+      },
+      "ru": {
+        "text": "дерево",
+        "roman": "derevo"
+      },
+      "es": {
+        "text": "árbol"
+      },
+      "el": {
+        "text": "δέντρο",
+        "roman": "déntro"
+      }
+    }
   }
 }
