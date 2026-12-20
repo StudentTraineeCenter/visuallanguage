@@ -1,0 +1,137 @@
+{
+  "bag": {
+    "train_originals": 513,
+    "train_balanced_total": 1000,
+    "val_originals": 103,
+    "test_originals": 103,
+    "added_from_dataset_zip_phone": 0,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 376
+  },
+  "bed": {
+    "train_originals": 164,
+    "train_balanced_total": 1000,
+    "val_originals": 33,
+    "test_originals": 33,
+    "added_from_dataset_zip_phone": 14,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 91
+  },
+  "bird": {
+    "train_originals": 1200,
+    "train_balanced_total": 1200,
+    "val_originals": 243,
+    "test_originals": 243,
+    "added_from_dataset_zip_phone": 2,
+    "added_from_dataset_zip_direct": 284,
+    "skipped_near_dups": 1421
+  },
+  "book": {
+    "train_originals": 269,
+    "train_balanced_total": 1000,
+    "val_originals": 55,
+    "test_originals": 55,
+    "added_from_dataset_zip_phone": 10,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 205
+  },
+  "cat": {
+    "train_originals": 1065,
+    "train_balanced_total": 1065,
+    "val_originals": 214,
+    "test_originals": 214,
+    "added_from_dataset_zip_phone": 9,
+    "added_from_dataset_zip_direct": 84,
+    "skipped_near_dups": 874
+  },
+  "chair": {
+    "train_originals": 1036,
+    "train_balanced_total": 1036,
+    "val_originals": 208,
+    "test_originals": 208,
+    "added_from_dataset_zip_phone": 19,
+    "added_from_dataset_zip_direct": 33,
+    "skipped_near_dups": 184
+  },
+  "cup": {
+    "train_originals": 656,
+    "train_balanced_total": 1000,
+    "val_originals": 133,
+    "test_originals": 132,
+    "added_from_dataset_zip_phone": 15,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 248
+  },
+  "dog": {
+    "train_originals": 967,
+    "train_balanced_total": 1000,
+    "val_originals": 194,
+    "test_originals": 194,
+    "added_from_dataset_zip_phone": 0,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 608
+  },
+  "horse": {
+    "train_originals": 404,
+    "train_balanced_total": 1000,
+    "val_originals": 82,
+    "test_originals": 82,
+    "added_from_dataset_zip_phone": 9,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 140
+  },
+  "lamp": {
+    "train_originals": 388,
+    "train_balanced_total": 1000,
+    "val_originals": 78,
+    "test_originals": 78,
+    "added_from_dataset_zip_phone": 18,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 198
+  },
+  "pants": {
+    "train_originals": 585,
+    "train_balanced_total": 1000,
+    "val_originals": 117,
+    "test_originals": 117,
+    "added_from_dataset_zip_phone": 7,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 116
+  },
+  "shirt": {
+    "train_originals": 197,
+    "train_balanced_total": 1000,
+    "val_originals": 41,
+    "test_originals": 41,
+    "added_from_dataset_zip_phone": 9,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 90
+  },
+  "shoe": {
+    "train_originals": 168,
+    "train_balanced_total": 1000,
+    "val_originals": 34,
+    "test_originals": 34,
+    "added_from_dataset_zip_phone": 0,
+    "added_from_dataset_zip_direct": 0,
+    "skipped_near_dups": 108
+  },
+  "table": {
+    "train_originals": 1021,
+    "train_balanced_total": 1021,
+    "val_originals": 205,
+    "test_originals": 205,
+    "added_from_dataset_zip_phone": 8,
+    "added_from_dataset_zip_direct": 23,
+    "skipped_near_dups": 107
+  },
+  "tree": {
+    "train_originals": 1044,
+    "train_balanced_total": 1044,
+    "val_originals": 210,
+    "test_originals": 210,
+    "added_from_dataset_zip_phone": 20,
+    "added_from_dataset_zip_direct": 44,
+    "skipped_near_dups": 232
+  }
+}

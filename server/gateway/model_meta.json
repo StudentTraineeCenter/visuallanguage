@@ -1,0 +1,31 @@
+{
+  "model": "visual_language",
+  "size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "bag",
+    "bed",
+    "bird",
+    "book",
+    "cat",
+    "chair",
+    "cup",
+    "dog",
+    "horse",
+    "lamp",
+    "pants",
+    "shirt",
+    "shoe",
+    "table",
+    "tree"
+  ]
+}

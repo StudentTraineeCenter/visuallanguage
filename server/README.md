@@ -51,3 +51,15 @@ Then open http://localhost:8080/docs
     python3 ml/scripts/make_triton_repo.py --name run2 --format plan
     cd server && docker compose up -d --build
     curl http://localhost:8080/health
+
+## Getting the trained model
+
+The model (`model.onnx`, 1.2 GB) is not stored in git. Download it from this repository's
+Releases page (tag `model-v1`) and place it at:
+
+    server/model_repository/visual_language/1/model.onnx
+
+Run it on Windows (CPU) with `server/run_local.ps1`, or on the GPU server with
+`docker compose up -d --build` inside `server/`.
+Model details and results are in `docs/results/`.
+Base weights: nvidia/C-RADIOv2-L (NVIDIA Open Model License).

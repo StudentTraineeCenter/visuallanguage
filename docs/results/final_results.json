@@ -1,0 +1,168 @@
+{
+  "val": {
+    "images": 1950,
+    "top1_accuracy": 0.9830769230769231,
+    "top3_accuracy": 0.9984615384615385,
+    "macro_f1": 0.9838382324051587,
+    "weighted_f1": 0.9830553995961226,
+    "nll_loss": 0.15557841956615448,
+    "mean_average_precision": 0.9939716112919037,
+    "phone_photos_count": 24,
+    "phone_photos_top1_accuracy": 1.0
+  },
+  "test": {
+    "images": 1949,
+    "top1_accuracy": 0.9758850692662904,
+    "top3_accuracy": 0.9979476654694716,
+    "macro_f1": 0.9735056473624787,
+    "weighted_f1": 0.9758948070694209,
+    "nll_loss": 0.1693793386220932,
+    "mean_average_precision": 0.9932899743061012,
+    "phone_photos_count": 25,
+    "phone_photos_top1_accuracy": 1.0
+  },
+  "test_per_class": {
+    "bag": {
+      "precision": 0.9807692307692307,
+      "recall": 0.9902912621359223,
+      "f1-score": 0.9855072463768116,
+      "support": 103.0
+    },
+    "bed": {
+      "precision": 0.9705882352941176,
+      "recall": 1.0,
+      "f1-score": 0.9850746268656716,
+      "support": 33.0
+    },
+    "bird": {
+      "precision": 0.9959016393442623,
+      "recall": 1.0,
+      "f1-score": 0.997946611909651,
+      "support": 243.0
+    },
+    "book": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9818181818181818,
+      "f1-score": 0.972972972972973,
+      "support": 55.0
+    },
+    "cat": {
+      "precision": 0.9769585253456221,
+      "recall": 0.9906542056074766,
+      "f1-score": 0.9837587006960556,
+      "support": 214.0
+    },
+    "chair": {
+      "precision": 0.9844559585492227,
+      "recall": 0.9134615384615384,
+      "f1-score": 0.9476309226932669,
+      "support": 208.0
+    },
+    "cup": {
+      "precision": 0.9924812030075187,
+      "recall": 1.0,
+      "f1-score": 0.9962264150943396,
+      "support": 132.0
+    },
+    "dog": {
+      "precision": 0.9842105263157894,
+      "recall": 0.9639175257731959,
+      "f1-score": 0.9739583333333334,
+      "support": 194.0
+    },
+    "horse": {
+      "precision": 0.9878048780487805,
+      "recall": 0.9878048780487805,
+      "f1-score": 0.9878048780487805,
+      "support": 82.0
+    },
+    "lamp": {
+      "precision": 0.9873417721518988,
+      "recall": 1.0,
+      "f1-score": 0.9936305732484076,
+      "support": 78.0
+    },
+    "pants": {
+      "precision": 1.0,
+      "recall": 0.9572649572649573,
+      "f1-score": 0.9781659388646288,
+      "support": 117.0
+    },
+    "shirt": {
+      "precision": 0.9090909090909091,
+      "recall": 0.975609756097561,
+      "f1-score": 0.9411764705882353,
+      "support": 41.0
+    },
+    "shoe": {
+      "precision": 0.9142857142857143,
+      "recall": 0.9411764705882353,
+      "f1-score": 0.927536231884058,
+      "support": 34.0
+    },
+    "table": {
+      "precision": 0.9170506912442397,
+      "recall": 0.9707317073170731,
+      "f1-score": 0.943127962085308,
+      "support": 205.0
+    },
+    "tree": {
+      "precision": 0.9904306220095693,
+      "recall": 0.9857142857142858,
+      "f1-score": 0.9880668257756563,
+      "support": 210.0
+    }
+  },
+  "test_top_confusions": [
+    {
+      "count": 17,
+      "true": "chair",
+      "pred": "table"
+    },
+    {
+      "count": 5,
+      "true": "dog",
+      "pred": "cat"
+    },
+    {
+      "count": 3,
+      "true": "table",
+      "pred": "chair"
+    },
+    {
+      "count": 3,
+      "true": "pants",
+      "pred": "shirt"
+    },
+    {
+      "count": 2,
+      "true": "table",
+      "pred": "tree"
+    },
+    {
+      "count": 2,
+      "true": "pants",
+      "pred": "shoe"
+    },
+    {
+      "count": 2,
+      "true": "cat",
+      "pred": "dog"
+    },
+    {
+      "count": 1,
+      "true": "tree",
+      "pred": "lamp"
+    },
+    {
+      "count": 1,
+      "true": "tree",
+      "pred": "horse"
+    },
+    {
+      "count": 1,
+      "true": "tree",
+      "pred": "bird"
+    }
+  ]
+}
